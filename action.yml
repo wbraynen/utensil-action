@@ -32,9 +32,9 @@ inputs:
     required: false
     default: 'false'
   upload-url:
-    description: 'Ingest endpoint URL'
+    description: 'Scan-report upload endpoint URL'
     required: false
-    default: 'https://api.utensil.tools/api/ingest'
+    default: 'https://api.utensil.tools/reports'
   cli-version:
     description: 'CLI version to use (tag name or "latest")'
     required: false
